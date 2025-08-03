@@ -1,0 +1,14 @@
+{
+  "name": "validador-cartao",
+  "version": "1.0.0",
+  "description": "A simple JavaScript utility to **validate credit card numbers** and **detect card flags** like Visa, Mastercard, Amex, Hipercard, Aura, and more.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
